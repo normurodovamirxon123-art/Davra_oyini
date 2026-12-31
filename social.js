@@ -39,3 +39,6 @@ async function inbox(){chatId++;app.innerHTML='<div class="c">Yuklanmoqda…</di
 const home1=home;
 home=function(m){chatId++;home1(m);if(P)app.firstElementChild.insertAdjacentHTML('beforeend','<button class="w" onclick="openChat()">🌍 Global chat</button><button class="w" onclick="inbox()">✉️ Xabarlarim</button>')};
 home();
+const draw2=draw;
+draw=function(){draw2();app.insertAdjacentHTML('beforeend','<button class="w" onclick="quit()">🚪 Bosh sahifaga chiqish</button>')};
+function quit(){if(confirm(S?'Xonani siz ochgansiz. Chiqsangiz, o’yin hamma uchun tugaydi. Chiqasizmi?':'O’yindan chiqasizmi?')){peer?.destroy();location.reload()}}
