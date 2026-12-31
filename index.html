@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Davra — do’stlar o’yini</title>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+:root{--t:#14163a;--g:#ffffff70;--b:#ffffffb0;--bg:#dfe6ff;--a:#5b4cf0}
+.dark{--t:#f1f2ff;--g:#ffffff14;--b:#ffffff30;--bg:#0d0f2b;--a:#8b7bff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:16px/1.45 -apple-system,system-ui,sans-serif;color:var(--t);background:var(--bg);padding:calc(14px + env(safe-area-inset-top)) 14px calc(24px + env(safe-area-inset-bottom))}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 10% 15%,#ff7ac6aa,transparent 40%),radial-gradient(circle at 90% 30%,#3ad8ffaa,transparent 42%),radial-gradient(circle at 40% 95%,#9d6bffaa,transparent 45%)}
+main{max-width:480px;margin:auto}
+header{display:flex;gap:8px;align-items:center}h1{flex:1;margin:0;font-size:30px;letter-spacing:-1px}
+.c,button,input{background:var(--g);border:1px solid var(--b);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);color:var(--t);border-radius:18px;font:inherit}
+.c{border-radius:28px;padding:18px;margin-top:14px;box-shadow:inset 0 1px 0 var(--b),0 12px 32px #0002}
+button,input{padding:12px 16px;min-height:48px}button{cursor:pointer;font-weight:600}button:active{transform:scale(.96)}
+input,.w{width:100%;margin-top:10px}.p{background:var(--a);color:#fff}.on{outline:3px solid var(--a)}
+.r{display:flex;justify-content:space-between;gap:8px;align-items:center}.out{opacity:.45}
+.code{font-size:44px;font-weight:800;letter-spacing:8px;text-align:center}
+small{opacity:.75}h3{margin:0 0 8px}
+.c{background:linear-gradient(135deg,#ffffff40,#ffffff08 45%,#ffffff20);backdrop-filter:blur(14px) saturate(200%);-webkit-backdrop-filter:blur(14px) saturate(200%);border-radius:36px}
+button{border-radius:999px;background:radial-gradient(120% 70% at 30% 0,#ffffff80,#ffffff10 55%,#ffffff30);box-shadow:inset 0 2px 3px #ffffffb0,inset 0 -6px 12px #ffffff40,0 8px 20px #20106030;transition:transform .45s cubic-bezier(.3,2.5,.5,1)}
+button:active{transform:scale(1.08,.9)}.p{background:radial-gradient(120% 70% at 30% 0,#ffffff90,transparent 55%),var(--a)}
+.grid{display:grid;gap:10px}.grid button{aspect-ratio:1.1;font-size:28px;padding:0;border-radius:45% 55% 50% 50%/55% 50% 50% 45%}
+body:before{inset:-45%;animation:flow 12s ease-in-out infinite alternate}@keyframes flow{to{transform:translate(8%,-6%) rotate(12deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.dark{--t:#f5cf66;--g:#ffffff0a;--b:#e8b92355;--bg:#000;--a:#8a6400}
+:root:not(.dark){--t:#5c4100;--a:#a87b00}
+.dark body:before{opacity:.22}.dark .c,.dark button{background:linear-gradient(135deg,#ffffff20,#ffffff03 50%,#e8b92318)}.dark .p{background:linear-gradient(135deg,#c99a1c,#5c4100);color:#fff3c4}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20400%20800%27%20preserveAspectRatio%3D%27none%27%20fill%3D%27none%27%20stroke%3D%27%23e8b923%27%3E%3Cpolyline%20points%3D%27250%2C126%20263%2C87%20265%2C49%27%20stroke-width%3D%270.55%27/%3E%3Cpolyline%20points%3D%27205%2C167%20216%2C165%20237%2C133%20250%2C126%20293%2C119%27%20stroke-width%3D%271.1%27/%3E%3Cpolyline%20points%3D%270%2C90%2040%2C95%2085%2C132%20108%2C132%20162%2C134%20205%2C167%20228%2C199%20255%2C209%20315%2C245%20372%2C244%27%20stroke-width%3D%272.2%27/%3E%3Cpolyline%20points%3D%27218%2C426%20198%2C471%20176%2C518%20166%2C564%20180%2C586%27%20stroke-width%3D%270.9%27/%3E%3Cpolyline%20points%3D%27400%2C330%20374%2C371%20337%2C378%20289%2C384%20262%2C396%20218%2C426%20162%2C467%20136%2C511%2086%2C538%27%20stroke-width%3D%271.8%27/%3E%3Cpolyline%20points%3D%27149%2C655%20148%2C617%20149%2C596%20150%2C561%20141%2C518%27%20stroke-width%3D%271.0%27/%3E%3Cpolyline%20points%3D%2740%2C800%2054%2C771%2066%2C743%2077%2C718%2098%2C685%20149%2C655%20168%2C635%20191%2C576%20235%2C531%27%20stroke-width%3D%272%27/%3E%3C/svg%3E") center/100% 100%;filter:drop-shadow(0 0 5px #ffcf40);opacity:.7}
+input,select{width:100%;color:var(--t)}select{padding:12px;border-radius:20px;background:var(--bg);font:inherit}progress{width:100%;accent-color:#e8b923}
+button:disabled{opacity:.4}.av{font-size:40px;width:68px;height:68px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--b)}
+.r1{border:4px solid #e8b923}.rg{border:4px solid #ffd94a;box-shadow:0 0 18px #ffcf40}.r2{border:4px solid #cfd6e0;box-shadow:0 0 16px #cfd6e0}.r3{border:4px solid #cd7f32;box-shadow:0 0 16px #cd7f32}
+.r1.av{box-shadow:none}.toast{position:fixed;left:16px;right:16px;bottom:24px;text-align:center;font-weight:700;background:#1a1300;color:#ffd94a;z-index:9}
+</style></head><body><main>
+<header><h1>Davra</h1><button id="mus" aria-label="Musiqa">🔇</button><button id="th" aria-label="Kun yoki tun">🌙</button><button id="ins" aria-label="O’rnatish">⬇️</button></header>
+<div id="app"></div></main>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="config.js"></script><script src="app.js"></script><script src="pro.js"></script><script src="social.js"></script></body></html>
